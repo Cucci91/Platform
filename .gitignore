@@ -1,0 +1,10 @@
+#temporary files Unreal engine
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+#temporary files system
+.vs/
+.idea/
+*.sln
