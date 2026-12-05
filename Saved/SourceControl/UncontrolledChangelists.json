@@ -7,7 +7,30 @@
 			"files": [
 				"C:/Users/Utente/Documents/Unreal Projects/Platform/Content/Input/Actions/IA_crouch.uasset",
 				"C:/Users/Utente/Documents/Unreal Projects/Platform/Content/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.uasset",
-				"C:/Users/Utente/Documents/Unreal Projects/Platform/Content/Input/IMC_Default.uasset"
+				"C:/Users/Utente/Documents/Unreal Projects/Platform/Content/Input/IMC_Default.uasset",
+				"C:/Users/Utente/Documents/Unreal Projects/Platform/Content/FreeAnimationLibrary/Animations/Climbing_Animations/Climbing/anim_Climb_Down_Right.uasset",
+				"C:/Users/Utente/Documents/Unreal Projects/Platform/Content/FreeAnimationLibrary/Animations/Climbing_Animations/Climbing/anim_Climb_Up_Left.uasset",
+				"C:/Users/Utente/Documents/Unreal Projects/Platform/Content/FreeAnimationLibrary/Animations/Crouch/anim_Crouch_Bwd_Left_Loop.uasset",
+				"C:/Users/Utente/Documents/Unreal Projects/Platform/Content/FreeAnimationLibrary/Animations/Crouch/anim_Crouch_Bwd_Loop.uasset",
+				"C:/Users/Utente/Documents/Unreal Projects/Platform/Content/FreeAnimationLibrary/Animations/Crouch/anim_Crouch_Bwd_Right_Loop.uasset",
+				"C:/Users/Utente/Documents/Unreal Projects/Platform/Content/FreeAnimationLibrary/Animations/Crouch/anim_Crouch_Fwd_Left_Loop.uasset",
+				"C:/Users/Utente/Documents/Unreal Projects/Platform/Content/FreeAnimationLibrary/Animations/Crouch/anim_Crouch_Fwd_Loop.uasset",
+				"C:/Users/Utente/Documents/Unreal Projects/Platform/Content/FreeAnimationLibrary/Animations/Crouch/anim_Crouch_Fwd_Right_Loop.uasset",
+				"C:/Users/Utente/Documents/Unreal Projects/Platform/Content/FreeAnimationLibrary/Animations/Crouch/anim_Crouch_Idle.uasset",
+				"C:/Users/Utente/Documents/Unreal Projects/Platform/Content/FreeAnimationLibrary/Animations/Crouch/anim_Crouch_Left_Loop.uasset",
+				"C:/Users/Utente/Documents/Unreal Projects/Platform/Content/FreeAnimationLibrary/Animations/Crouch/anim_Crouch_Right_Loop.uasset",
+				"C:/Users/Utente/Documents/Unreal Projects/Platform/Content/Characters/Mannequins/Anims/Unarmed/ABP_Unarmed.uasset",
+				"C:/Users/Utente/Documents/Unreal Projects/Platform/Content/Characters/Mannequins/Anims/Unarmed/Crouch/Crouch.uasset",
+				"C:/Users/Utente/Documents/Unreal Projects/Platform/Content/Characters/Mannequins/Anims/Unarmed/Crouch/CrouchWalk.uasset",
+				"C:/Users/Utente/Documents/Unreal Projects/Platform/Content/Characters/Mannequins/Anims/Unarmed/Jog/Crouch/anim_Crouch_Bwd_Left_Loop.uasset",
+				"C:/Users/Utente/Documents/Unreal Projects/Platform/Content/Characters/Mannequins/Anims/Unarmed/Jog/Crouch/anim_Crouch_Bwd_Loop.uasset",
+				"C:/Users/Utente/Documents/Unreal Projects/Platform/Content/Characters/Mannequins/Anims/Unarmed/Jog/Crouch/anim_Crouch_Bwd_Right_Loop.uasset",
+				"C:/Users/Utente/Documents/Unreal Projects/Platform/Content/Characters/Mannequins/Anims/Unarmed/Jog/Crouch/anim_Crouch_Fwd_Left_Loop.uasset",
+				"C:/Users/Utente/Documents/Unreal Projects/Platform/Content/Characters/Mannequins/Anims/Unarmed/Jog/Crouch/anim_Crouch_Fwd_Loop.uasset",
+				"C:/Users/Utente/Documents/Unreal Projects/Platform/Content/Characters/Mannequins/Anims/Unarmed/Jog/Crouch/anim_Crouch_Fwd_Right_Loop.uasset",
+				"C:/Users/Utente/Documents/Unreal Projects/Platform/Content/Characters/Mannequins/Anims/Unarmed/Jog/Crouch/anim_Crouch_Idle.uasset",
+				"C:/Users/Utente/Documents/Unreal Projects/Platform/Content/Characters/Mannequins/Anims/Unarmed/Jog/Crouch/anim_Crouch_Left_Loop.uasset",
+				"C:/Users/Utente/Documents/Unreal Projects/Platform/Content/Characters/Mannequins/Anims/Unarmed/Jog/Crouch/anim_Crouch_Right_Loop.uasset"
 			]
 		}
 	]
