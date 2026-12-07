@@ -1,6 +1,16 @@
-[20052:17276:1205/095503.516:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
-[20052:17276:1205/095503.560:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
-[24916:5740:1205/095508.301:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-EF1BB0B25BEE8DD617B4EDBC464117A9 will be ignored
-[20052:12872:1205/095510.887:ERROR:cast_crl.cc(443)] CRL - Verification failed.
-[20052:12872:1205/100556.857:ERROR:cast_crl.cc(443)] CRL - Verification failed.
-[20052:17276:1205/104701.550:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
+[21304:15044:1206/111703.165:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[21304:15044:1206/111703.206:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[18920:8340:1206/111706.830:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-C4F47CE96CDF1BE43FC03CB91594F16C will be ignored
+[21304:19280:1206/111710.071:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[26848:25992:1206/123109.208:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[21304:19280:1206/123109.227:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[26848:25992:1206/123109.241:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[26848:25992:1206/123118.181:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[26848:25992:1206/123130.456:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[21304:19280:1206/145309.232:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[26848:25992:1206/145309.261:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[26848:25992:1206/145309.295:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[26848:25992:1206/145318.178:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -107
+[26848:25992:1206/145326.162:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[21304:19280:1206/160309.377:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[21304:15044:1206/174629.136:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
