@@ -1,9 +1,22 @@
-[18232:11232:1207/152800.716:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
-[18232:8184:1207/152800.748:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
-[18232:11232:1207/152800.765:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
-[11104:15036:1207/152804.027:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-EFD09852AA8368E046A76C9A380D61A8 will be ignored
-[18232:692:1207/152807.394:ERROR:cast_crl.cc(443)] CRL - Verification failed.
-[1616:17336:1207/163007.635:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
-[1616:17336:1207/163008.300:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
-[18232:692:1207/163013.696:ERROR:cast_crl.cc(443)] CRL - Verification failed.
-[18232:11232:1207/170204.149:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
+[13116:16568:1208/143841.524:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[13116:4544:1208/143841.559:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[13116:16568:1208/143841.585:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[13436:14016:1208/143845.076:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-2C94B9B3B3D7F9826E16479934C3E3F4 will be ignored
+[13636:4492:1208/143845.243:ERROR:entry_impl.cc(1029)] No file for 80000014
+[13636:4492:1208/143845.247:ERROR:entry_impl.cc(1029)] No file for 80000016
+[13636:4492:1208/143845.247:ERROR:entry_impl.cc(1029)] No file for 80000015
+[13636:4492:1208/143845.249:ERROR:entry_impl.cc(1029)] No file for 80000019
+[13636:4492:1208/143845.251:ERROR:entry_impl.cc(1029)] No file for 80000017
+[13636:4492:1208/143845.256:ERROR:entry_impl.cc(1029)] No file for 8000001b
+[13636:4492:1208/143845.256:ERROR:entry_impl.cc(1029)] No file for 80000022
+[13636:4492:1208/143845.257:ERROR:entry_impl.cc(1029)] No file for 80000018
+[13636:4492:1208/143845.259:ERROR:entry_impl.cc(1029)] No file for 80000021
+[13636:4492:1208/143845.260:ERROR:entry_impl.cc(1029)] No file for 80000020
+[13636:4492:1208/143845.434:ERROR:entry_impl.cc(1029)] No file for 80000025
+[13636:4492:1208/143845.639:ERROR:entry_impl.cc(1029)] No file for 8000001e
+[13636:4492:1208/143845.639:ERROR:entry_impl.cc(1029)] No file for 8000001c
+[13116:4748:1208/143848.255:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[13116:4748:1208/152734.801:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[13636:4320:1208/165247.468:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[13636:4320:1208/165247.494:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -107
+[13116:16568:1208/174830.967:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
